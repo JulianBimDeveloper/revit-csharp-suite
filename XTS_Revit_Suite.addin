@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>XTS Revit Suite</Name>
+    <Assembly>C:\Users\JulianBimDeveloper\OneDrive - NUPD COMPUTER S.L\Documentos\JulianBimDeveloper\XTS MODELS SB\DEPLOYMENT\artifacts\00_DEPLOYMENT\XTS_RVT_Suite.dll</Assembly>
+    <FullClassName>XTS_Revit_Suite.App</FullClassName>
+    <AddInId>B47C8F6A-C9CB-4576-8529-BFB638106B33</AddInId>
+    <VendorId>XTS</VendorId>
+    <VendorDescription>XTS BIM Suite - Herramientas de gestión ferroviaria ADIF</VendorDescription>
+  </AddIn>
+</RevitAddIns>
